@@ -1,0 +1,12 @@
+v1
+DSP_BALANCING_IMPLEMENTATION,DSP_BLOCKS,filter_control:ctrl|lpm_mult:Mult0|mult_7dt:auto_generated|mac_out2,
+DSP_BALANCING_IMPLEMENTATION,DSP_BLOCKS,top:core|mult:mult_8|lpm_mult:Mult0|mult_73t:auto_generated|mac_out2,
+DSP_BALANCING_IMPLEMENTATION,DSP_BLOCKS,top:core|mult:mult_7|lpm_mult:Mult0|mult_73t:auto_generated|mac_out2,
+DSP_BALANCING_IMPLEMENTATION,DSP_BLOCKS,top:core|mult:mult_6|lpm_mult:Mult0|mult_73t:auto_generated|mac_out2,
+DSP_BALANCING_IMPLEMENTATION,DSP_BLOCKS,top:core|mult:mult_5|lpm_mult:Mult0|mult_73t:auto_generated|mac_out2,
+DSP_BALANCING_IMPLEMENTATION,DSP_BLOCKS,top:core|mult:mult_4|lpm_mult:Mult0|mult_73t:auto_generated|mac_out2,
+DSP_BALANCING_IMPLEMENTATION,DSP_BLOCKS,top:core|mult:mult_3|lpm_mult:Mult0|mult_73t:auto_generated|mac_out2,
+DSP_BALANCING_IMPLEMENTATION,DSP_BLOCKS,top:core|mult:mult_2|lpm_mult:Mult0|mult_73t:auto_generated|mac_out2,
+DSP_BALANCING_IMPLEMENTATION,DSP_BLOCKS,top:core|mult:mult_1|lpm_mult:Mult0|mult_73t:auto_generated|mac_out2,
+DSP_BALANCING_IMPLEMENTATION,DSP_BLOCKS,top:core|mult:mult_0|lpm_mult:Mult0|mult_73t:auto_generated|mac_out2,
+PORT_SWAPPING,PORT_SWAPPING_FINISHED,filter_control:ctrl|lpm_mult:Mult0|mult_7dt:auto_generated|mac_mult1,

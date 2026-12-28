@@ -1,0 +1,16 @@
+Fitter Status : Successful - Fri Dec 25 17:54:26 2026
+Quartus II Version : 11.0 Build 208 07/03/2011 SP 1 SJ Full Version
+Revision Name : DE2_115_TestXstA
+Top-level Entity Name : DE2_115_TestXstA
+Family : Cyclone IV E
+Device : EP4CE115F29C7
+Timing Models : Final
+Total logic elements : 8,840 / 114,480 ( 8 % )
+    Total combinational functions : 6,576 / 114,480 ( 6 % )
+    Dedicated logic registers : 5,812 / 114,480 ( 5 % )
+Total registers : 5812
+Total pins : 22 / 529 ( 4 % )
+Total virtual pins : 0
+Total memory bits : 942,376 / 3,981,312 ( 24 % )
+Embedded Multiplier 9-bit elements : 64 / 532 ( 12 % )
+Total PLLs : 1 / 4 ( 25 % )

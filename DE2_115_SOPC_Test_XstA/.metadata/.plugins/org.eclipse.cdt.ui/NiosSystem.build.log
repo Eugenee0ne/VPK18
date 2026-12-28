@@ -1,0 +1,5 @@
+
+**** Build of configuration Nios II for project NiosSystem ****
+
+make -j all 
+Makefile:227: *** BSP directory does not exist: ../cpu_0_bsp/.  Stop.

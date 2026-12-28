@@ -1,0 +1,118 @@
+// 32-bit Avalon-MM register map. All offsets are in bytes.
+// RESET.hold resets the processing path only. Configuration remains writable.
+addrmap filter_regs {
+    name = "Потоковый фильтр 3×3";
+    desc = "Обработка кадра без дополнения границ порциями до 1000 пикселей.";
+    default regwidth = 32;
+    default accesswidth = 32;
+
+    reg {
+        name = "Версия IP-блока";
+        desc = "Аппаратная обёртка подаёт 0x00010000 для версии 1.0.";
+        field { sw = r; hw = w; } version_id[31:0];
+    } VERSION @ 0x00;
+
+    reg {
+        name = "Программный сброс";
+        desc = "Единица удерживает тракт, счётчики и очереди в сбросе. Ноль разрешает работу.";
+        field { sw = rw; hw = r; } hold[0:0] = 1;
+    } RESET @ 0x04;
+
+    reg {
+        name = "Запуск порции";
+        desc = "Запись единицы формирует запрос на один такт. FSM проверяет условия запуска.";
+        field { sw = w; hw = r; singlepulse; } go[0:0] = 0;
+    } START @ 0x08;
+
+    reg {
+        name = "Состояние фильтра";
+        default sw = r;
+        default hw = w;
+        field { desc = "Разрешена загрузка пикселей в RAM."; } READY[0:0];
+        field { desc = "Выполняется обработка или завершение конвейера."; } BUSY[1:1];
+        field { desc = "Порция завершена. Снимается при новом принятом старте или сбросе."; } DONE[2:2];
+        field { desc = "Вся заданная порция загружена."; } IN_VALID[3:3];
+        field { desc = "Разрешено чтение, в FIFO есть данные."; } OUT_VALID[4:4];
+        field { desc = "Выходная FIFO заполнена."; } FIFO_FULL[5:5];
+        field { desc = "Выходная FIFO пуста."; } FIFO_EMPTY[6:6];
+        field { desc = "Последняя порция обработана. Сохраняется до сброса."; } FRAME_DONE[7:7];
+    } STATUS @ 0x0C;
+
+    reg {
+        name = "Флаги ошибок";
+        desc = "Аппаратная логика удерживает обнаруженные ошибки до сброса.";
+        default sw = r;
+        default hw = w;
+        field { desc = "Запись сверх размера порции."; } RAM_OVERFLOW[0:0];
+        field { desc = "Чтение пустой выходной FIFO."; } FIFO_UNDERFLOW[1:1];
+        field { desc = "Переполнение выходной FIFO."; } FIFO_OVERFLOW[2:2];
+        field { desc = "Запуск при занятости, неполной загрузке или до конца выгрузки."; } START_ERROR[3:3];
+        field { desc = "Ошибка размера, суммы весов или режима доступа."; } CONFIG_ERROR[4:4];
+    } ERROR @ 0x10;
+
+    reg {
+        name = "Ширина изображения";
+        desc = "От 3 до глубины внутренней FIFO строк, по умолчанию до 256.";
+        field { sw = rw; hw = r; } width_px[15:0] = 0;
+    } IMG_WIDTH @ 0x14;
+
+    reg {
+        name = "Высота изображения";
+        desc = "От 3 до 65535 строк.";
+        field { sw = rw; hw = r; } height_px[15:0] = 0;
+    } IMG_HEIGHT @ 0x18;
+
+    reg {
+        name = "Размер текущей порции";
+        desc = "От 1 до 1000 пикселей в пределах остатка кадра.";
+        field { sw = rw; hw = r; } count[9:0] = 0;
+    } BLOCK_SIZE @ 0x1C;
+
+    reg {
+        name = "Запись входного пикселя";
+        desc = "Каждая запись передаёт один байт яркости. Обёртка согласует импульс swmod с появлением нового значения перед записью в RAM.";
+        field { sw = w; hw = r; swmod; } pixel[7:0] = 0;
+    } DATA_IN @ 0x20;
+
+    reg {
+        name = "Чтение выходного пикселя";
+        desc = "Обёртка заранее выставляет первый байт FIFO. При разрешённом чтении swacc подтверждает его потребление.";
+        field { sw = r; hw = w; swacc; } pixel[7:0];
+    } DATA_OUT @ 0x24;
+
+    reg {
+        name = "Количество байтов, принятых в RAM";
+        field { sw = r; hw = w; } count[9:0];
+    } IN_COUNT @ 0x28;
+
+    reg {
+        name = "Количество непрочитанных результатов";
+        field { sw = r; hw = w; } count[9:0];
+    } OUT_COUNT @ 0x2C;
+
+    reg coefficient {
+        field {
+            desc = "Знаковый 8-битный вес в дополнительном коде. Обёртка интерпретирует 0xFF как −1.";
+            sw = rw;
+            hw = r;
+        } weight[7:0] = 0;
+    };
+    coefficient COEFF0 @ 0x30;
+    COEFF0->name = "Правый нижний коэффициент";
+    coefficient COEFF1 @ 0x34;
+    COEFF1->name = "Нижний центральный коэффициент";
+    coefficient COEFF2 @ 0x38;
+    COEFF2->name = "Левый нижний коэффициент";
+    coefficient COEFF3 @ 0x3C;
+    COEFF3->name = "Правый средний коэффициент";
+    coefficient COEFF4 @ 0x40;
+    COEFF4->name = "Центральный коэффициент";
+    coefficient COEFF5 @ 0x44;
+    COEFF5->name = "Левый средний коэффициент";
+    coefficient COEFF6 @ 0x48;
+    COEFF6->name = "Правый верхний коэффициент";
+    coefficient COEFF7 @ 0x4C;
+    COEFF7->name = "Верхний центральный коэффициент";
+    coefficient COEFF8 @ 0x50;
+    COEFF8->name = "Левый верхний коэффициент";
+};

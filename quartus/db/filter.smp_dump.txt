@@ -1,0 +1,8 @@
+
+State Machine - |filter_ip|filter_control:ctrl|state
+Name state.UNLOAD state.DRAIN state.PROCESS state.LOAD state.FINISHED 
+state.LOAD 0 0 0 0 0 
+state.PROCESS 0 0 1 1 0 
+state.DRAIN 0 1 0 1 0 
+state.UNLOAD 1 0 0 1 0 
+state.FINISHED 0 0 0 1 1 

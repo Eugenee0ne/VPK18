@@ -1,0 +1,12 @@
+INTENDED_DEVICE_FAMILY="Cyclone IV E"
+LPM_TYPE=altfp_log
+PIPELINE=21
+WIDTH_EXP=8
+WIDTH_MAN=23
+DEVICE_FAMILY="Cyclone IV E"
+CBX_AUTO_BLACKBOX=ALL
+aclr
+clk_en
+clock
+data
+result

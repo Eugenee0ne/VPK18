@@ -1,0 +1,17 @@
+
+State Machine - |DE2_115_TestXstA|NiosSystem:inst8|filter_sopc_0:the_filter_sopc_0|filter_sopc:filter_sopc_0|filter_sopc_bridge:bridge|filter_ip:ip|filter_control:ctrl|state
+Name state.UNLOAD state.DRAIN state.PROCESS state.LOAD state.FINISHED 
+state.LOAD 0 0 0 0 0 
+state.PROCESS 0 0 1 1 0 
+state.DRAIN 0 1 0 1 0 
+state.UNLOAD 1 0 0 1 0 
+state.FINISHED 0 0 0 1 1 
+
+State Machine - |DE2_115_TestXstA|NiosSystem:inst8|cpu_0:the_cpu_0|cpu_0_nios2_oci:the_cpu_0_nios2_oci|cpu_0_jtag_debug_module_wrapper:the_cpu_0_jtag_debug_module_wrapper|cpu_0_jtag_debug_module_tck:the_cpu_0_jtag_debug_module_tck|DRsize
+Name DRsize.101 DRsize.100 DRsize.011 DRsize.010 DRsize.001 DRsize.000 
+DRsize.000 0 0 0 0 0 0 
+DRsize.001 0 0 0 0 1 1 
+DRsize.010 0 0 0 1 0 1 
+DRsize.011 0 0 1 0 0 1 
+DRsize.100 0 1 0 0 0 1 
+DRsize.101 1 0 0 0 0 1 

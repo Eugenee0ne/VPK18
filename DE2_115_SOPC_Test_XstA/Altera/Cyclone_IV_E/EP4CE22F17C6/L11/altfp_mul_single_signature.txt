@@ -1,0 +1,12 @@
+c:\altera\91sp2\quartus\bin\qmegawiz -silent module=altfp_mult -f:"XXX.txt" altfp_mul_single.vhd
+clock=clock
+clk_en=clk_en
+aclr=aclr
+INTENDED_DEVICE_FAMILY="Cyclone IV E"
+dataa=dataa
+datab=datab
+result=result
+PIPELINE=11
+WIDTH_EXP=8
+WIDTH_MAN=23
+

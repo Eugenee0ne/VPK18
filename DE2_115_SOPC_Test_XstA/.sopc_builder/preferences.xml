@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<preferences>
+ <debug showDebugMenu="0" />
+ <systemtable filter="into_extfunc_0">
+  <columns>
+   <opcodeName visible="0" />
+   <connections preferredWidth="47" />
+   <irq preferredWidth="34" />
+   <export visible="0" />
+  </columns>
+ </systemtable>
+ <clocktable>
+  <columns>
+   <clockname preferredWidth="195" />
+   <clocksource preferredWidth="196" />
+   <frequency preferredWidth="195" />
+  </columns>
+ </clocktable>
+ <window width="1186" height="740" x="327" y="155" />
+ <library
+   expandedCategories="Library/Bridges and Adapters,Library/Bridges and Adapters/Streaming,Project,Project/custom_bridge,Library,Library/Processors,Library/Processor Additions,Library/Bridges and Adapters/Memory Mapped" />
+</preferences>

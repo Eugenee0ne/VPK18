@@ -1,0 +1,8 @@
+
+**** Build of configuration Nios II for project NiosSystem ****
+
+make all 
+Info: Building ../NiosSystem_bsp/
+make --no-print-directory -C ../NiosSystem_bsp/
+[BSP build complete]
+[cpu_0 build complete]

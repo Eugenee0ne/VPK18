@@ -1,0 +1,20 @@
+<?xml version="1.0" ?>
+<LOG_ROOT>
+	<PROJECT NAME="filter">
+		<CBX_INST_ENTRY INSTANCE_NAME="|filter_ip|top:core|mult:mult_1|lpm_mult:Mult0" CBX_FILE_NAME="mult_73t.tdf"/>
+		<CBX_INST_ENTRY INSTANCE_NAME="|filter_ip|top:core|mult:mult_5|lpm_mult:Mult0" CBX_FILE_NAME="mult_73t.tdf"/>
+		<CBX_INST_ENTRY INSTANCE_NAME="|filter_ip|filter_control:ctrl|lpm_mult:Mult0" CBX_FILE_NAME="mult_7dt.tdf"/>
+		<CBX_INST_ENTRY INSTANCE_NAME="|filter_ip|top:core|fifo:fifo_1|altsyncram:mem_rtl_0" CBX_FILE_NAME="altsyncram_hci1.tdf"/>
+		<CBX_INST_ENTRY INSTANCE_NAME="|filter_ip|top:core|mult:mult_2|lpm_mult:Mult0" CBX_FILE_NAME="mult_73t.tdf"/>
+		<CBX_INST_ENTRY INSTANCE_NAME="|filter_ip|top:core|mult:mult_6|lpm_mult:Mult0" CBX_FILE_NAME="mult_73t.tdf"/>
+		<CBX_INST_ENTRY INSTANCE_NAME="|filter_ip|top:core|altshift_taps:mult8_d1_rtl_0" CBX_FILE_NAME="shift_taps_c6m.tdf"/>
+		<CBX_INST_ENTRY INSTANCE_NAME="|filter_ip|top:core|fifo:fifo_2|altsyncram:mem_rtl_0" CBX_FILE_NAME="altsyncram_hci1.tdf"/>
+		<CBX_INST_ENTRY INSTANCE_NAME="|filter_ip|top:core|mult:mult_3|lpm_mult:Mult0" CBX_FILE_NAME="mult_73t.tdf"/>
+		<CBX_INST_ENTRY INSTANCE_NAME="|filter_ip|top:core|mult:mult_7|lpm_mult:Mult0" CBX_FILE_NAME="mult_73t.tdf"/>
+		<CBX_INST_ENTRY INSTANCE_NAME="|filter_ip|RAM:input_ram|altsyncram:ram_rtl_0" CBX_FILE_NAME="altsyncram_42h1.tdf"/>
+		<CBX_INST_ENTRY INSTANCE_NAME="|filter_ip|output_fifo:output_fifo|altsyncram:mem_rtl_0" CBX_FILE_NAME="altsyncram_j1e1.tdf"/>
+		<CBX_INST_ENTRY INSTANCE_NAME="|filter_ip|top:core|mult:mult_0|lpm_mult:Mult0" CBX_FILE_NAME="mult_73t.tdf"/>
+		<CBX_INST_ENTRY INSTANCE_NAME="|filter_ip|top:core|mult:mult_4|lpm_mult:Mult0" CBX_FILE_NAME="mult_73t.tdf"/>
+		<CBX_INST_ENTRY INSTANCE_NAME="|filter_ip|top:core|mult:mult_8|lpm_mult:Mult0" CBX_FILE_NAME="mult_73t.tdf"/>
+	</PROJECT>
+</LOG_ROOT>

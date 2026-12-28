@@ -1,0 +1,12 @@
+c:\altera\91sp2\quartus\bin\qmegawiz -silent module=altfp_exp -f:"XXX.txt" altfp_exp_single.vhd
+clock=clock
+clk_en=clk_en
+aclr=aclr
+INTENDED_DEVICE_FAMILY="Cyclone IV E"
+dataa=dataa
+result=result
+PIPELINE=17
+ROUNDING=TO_NEAREST
+WIDTH_EXP=8
+WIDTH_MAN=23
+
